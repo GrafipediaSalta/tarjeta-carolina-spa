@@ -1,0 +1,76 @@
+{
+  "_nota": "Fuente de verdad del contenido editable de la tarjeta. Después de editar, regenerar index.html con: node ~/.openclaw/tools/tarjetas/render-carolina-spa.js",
+  "tratamientos": [
+    {
+      "titulo": "Faciales",
+      "sub": "Para cada tipo de piel",
+      "img": "img/carolina-faciales.webp",
+      "alt": "Tratamiento facial con mascarilla de arcilla",
+      "posicion": "center 40%",
+      "items": [
+        { "nombre": "Limpieza e higiene profunda", "descripcion": "Quita impurezas, células muertas y exceso de sebo. Suele incluir exfoliación, vapor o enzimas, extracciones y mascarilla calmante o hidratante.", "consulta": "Limpieza facial profunda", "boton": "Consultar precio" },
+        { "nombre": "Hidratación y luminosidad", "descripcion": "Sueros, ampollas, colágeno o activos iluminadores que devuelven agua, suavidad y un tono más parejo a la piel.", "consulta": "Hidratación y luminosidad facial", "boton": "Consultar precio" },
+        { "nombre": "Antiedad y lifting", "descripcion": "Masajes tensores, principios activos o radiofrecuencia para mejorar la firmeza y suavizar las líneas de expresión.", "consulta": "Tratamiento antiedad y lifting", "boton": "Consultar precio" },
+        { "nombre": "Acné, manchas o piel sensible", "descripcion": "Peelings suaves, fórmulas descongestivas y protocolos dirigidos a marcas, poros o rojeces.", "consulta": "Tratamiento para acné, manchas o piel sensible", "boton": "Consultar precio" }
+      ]
+    },
+    {
+      "titulo": "Corporales",
+      "sub": "Relajar, nutrir y modelar",
+      "img": "img/carolina-corporales.webp",
+      "alt": "Masaje con piedras calientes",
+      "posicion": "center",
+      "items": [
+        { "nombre": "Masajes", "descripcion": "Relajantes o suecos, descontracturantes o de tejido profundo, con piedras calientes y aromaterapia para aliviar tensiones y mejorar la circulación.", "consulta": "Masajes", "boton": "Consultar precio" },
+        { "nombre": "Exfoliación y envolturas", "descripcion": "Exfoliantes corporales combinados con envolturas de barro, arcillas, algas o hidratantes para suavizar y nutrir la piel de todo el cuerpo.", "consulta": "Exfoliación y envolturas corporales", "boton": "Consultar precio" },
+        { "nombre": "Drenaje linfático y modeladores", "descripcion": "Ayudan a reducir la retención de líquidos, mejoran la circulación y trabajan abdomen, piernas o glúteos con técnicas manuales o aparatología.", "consulta": "Drenaje linfático y modeladores", "boton": "Consultar precio" }
+      ]
+    },
+    {
+      "titulo": "Depilación definitiva",
+      "sub": "Láser o luz pulsada",
+      "img": "img/carolina-depilacion.webp",
+      "alt": "Sesión de depilación definitiva",
+      "posicion": "center",
+      "items": [
+        { "nombre": "Depilación definitiva", "descripcion": "Pulsos de luz que debilitan el folículo piloso desde la raíz y reducen el crecimiento del vello de forma progresiva y duradera, hasta hacerlo prácticamente imperceptible.", "consulta": "Depilación definitiva", "boton": "Consultar precio" }
+      ]
+    }
+  ],
+  "galeria": [
+    { "img": "img/carolina-galeria-1.webp", "alt": "Vapor facial", "texto": "Vapor y limpieza" },
+    { "img": "img/carolina-galeria-2.webp", "alt": "Envoltura corporal de arcilla", "texto": "Envolturas de arcilla" },
+    { "img": "img/carolina-galeria-3.webp", "alt": "Aceites para aromaterapia", "texto": "Aceites y aromaterapia" },
+    { "img": "img/carolina-galeria-4.webp", "alt": "Piedras calientes en agua humeante", "texto": "Piedras calientes" }
+  ],
+  "promo": {
+    "visible": true,
+    "titulo": "[Promo a definir]",
+    "texto": "[Texto de la promo: tratamiento, beneficio y vigencia]",
+    "boton": "Quiero la promo",
+    "consulta": "la promo del mes",
+    "img": "img/carolina-promo.webp"
+  },
+  "pago": {
+    "alias": "carospa.14",
+    "sena": "[Seña: monto y condiciones a confirmar]"
+  },
+  "horarios": [
+    { "d": 1, "dia": "Lunes", "franjas": [["9:00", "13:00"], ["17:00", "22:00"]] },
+    { "d": 2, "dia": "Martes", "franjas": [["9:00", "13:00"], ["17:00", "22:00"]] },
+    { "d": 3, "dia": "Miércoles", "franjas": [["9:00", "13:00"], ["17:00", "22:00"]] },
+    { "d": 4, "dia": "Jueves", "franjas": [["9:00", "13:00"], ["17:00", "22:00"]] },
+    { "d": 5, "dia": "Viernes", "franjas": [["9:00", "13:00"], ["17:00", "22:00"]] },
+    { "d": 6, "dia": "Sábado", "franjas": [["9:00", "13:00"]] },
+    { "d": 0, "dia": "Domingo", "franjas": [] }
+  ],
+  "cuidados": [
+    { "titulo": "Antes de la depilación definitiva", "items": ["Evitá el sol y las camas solares los días previos.", "No uses cera ni pinza; podés rasurar la zona el día anterior.", "Vení con la piel limpia, sin cremas ni perfume."] },
+    { "titulo": "Después de la sesión", "items": ["Usá protector solar en la zona tratada.", "Evitá sauna, pileta con cloro y calor intenso por un par de días.", "Hidratá la piel con una crema suave."] }
+  ],
+  "faq": [
+    { "pregunta": "¿Cuántas sesiones necesito?", "respuesta": "Depende de cada piel, de la zona y del tratamiento. Lo evaluamos en tu primera consulta." },
+    { "pregunta": "¿Cuánto dura un turno?", "respuesta": "Cada tratamiento tiene su tiempo. Al consultar por WhatsApp te contamos cuánto dura el que elegiste." },
+    { "pregunta": "¿Necesito llevar algo?", "respuesta": "No hace falta: tenemos todo lo necesario. Solo vení con tiempo para disfrutar." }
+  ]
+}
